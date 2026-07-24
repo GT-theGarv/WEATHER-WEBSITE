@@ -1,5 +1,8 @@
 # Weather App
 
+#live-demo:
+https://weather-website-fiji.onrender.com/
+
 A simple full-stack weather application. Enter a city name, pick which weather details you care about, and get live data pulled from the OpenWeatherMap API.
 
 ## Project Structure
