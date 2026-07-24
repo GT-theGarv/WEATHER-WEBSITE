@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="/HTML/homecss.css">
+</head>
+<body>
+    <header>
+        <div class="brand">
+            <img src="/HTML/icon.jpg" alt="Weather icon">
+            <div>
+                <p class="eyebrow">Daily forecast</p>
+                <h3>Weather app</h3>
+            </div>
+        </div>
+    </header>
+    <div class="container">
+        <div class="search-panel">  
+            <form>
+                City name: <input type="text" name="cityname" id="cityname">
+            </form>
+        </div>
+    </div>
+        <div class="new">
+            <form>
+            <div class="panel-grid">
+                <div class="new1">
+                    <h4>Temperature</h4>
+                    <label><input type="checkbox" name="fields" checked value="description">Description</label>
+                    <label><input type="checkbox" name="fields" checked value="temp">Temperature</label>
+                    <label><input type="checkbox" name="fields" checked value="feels_like">Feels Like</label>
+                    <label><input type="checkbox" name="fields" checked value="temp_min">Minimum Temperature</label>
+                    <label><input type="checkbox" name="fields" checked value="temp_max">Maximum Temperature</label>
+                </div>
+                <div class="new2">
+                    <h4>Atmosphere</h4>
+                    <label><input type="checkbox" name="fields" checked value="pressure">Pressure</label>
+                    <label><input type="checkbox" name="fields" checked value="humidity">Humidity</label>
+                    <label><input type="checkbox" name="fields" checked value="sea_level">Sea Level</label>
+                    <label><input type="checkbox" name="fields" checked value="grnd_level">Ground Level</label>
+                    <label><input type="checkbox" name="fields" checked value="visibility">Visibility</label>
+                    <label><input type="checkbox" name="fields" checked value="wind">Wind</label>  
+                </div>
+                <div class="new3">
+                    <h4>Sun</h4>
+                    <label><input type="checkbox" name="fields" checked value="sunrise">Sunrise</label>
+                    <label><input type="checkbox" name="fields" checked value="sunset">Sunset</label>
+                </div>
+            </div>
+            <div class="actions">
+                <button type="button" onclick="getWeather()">Get Weather</button>
+                <button type="reset">Reset</button>
+            </div>
+            </form>
+        </div>
+        <div id="info"></div>
+        <script src="/HTML/home.js"></script>
+</body>
+</html>
